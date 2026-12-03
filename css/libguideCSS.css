@@ -164,7 +164,12 @@ h4 {
 }
    
 .ur-div {
-   background-color: #fcf1f6;
+   background: #EDF3EC;
+   background: linear-gradient(45deg, rgba(237, 243, 236, 1) 1%, rgba(231, 243, 248, 1) 28%, rgba(248, 243, 252, 1) 55%, rgba(252, 241, 246, 1) 87%);
+}
+
+.legendary-div {
+   background:
 }
 
 .inline-img {
