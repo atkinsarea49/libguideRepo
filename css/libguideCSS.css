@@ -181,3 +181,7 @@ h4 {
    color: #005035;
   font-weight: 1000;
 }
+
+.bird-box > div {
+   flex: 1 1 0px;
+}
